@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravy Run — a turkey escape game</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #17090a; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: Georgia, "Times New Roman", serif; }
+  #frame { position: relative; aspect-ratio: 16 / 10; width: 100vw; max-height: 100vh;
+           max-width: 160vh; box-shadow: 0 24px 80px rgba(0,0,0,.75); }
+  canvas#game { display: block; width: 100%; height: 100%; }
+  noscript { color: #ffe9c4; font: 16px Georgia, serif; }
+</style>
+</head>
+<body>
+<div id="frame">
+  <canvas id="game" width="1280" height="800" aria-label="Gravy Run, a turkey escape game"></canvas>
+</div>
+<noscript>Gravy Run needs JavaScript turned on to run.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
